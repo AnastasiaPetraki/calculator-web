@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>CALCULATOR</h1>
+    <input type="text" id="input" placeholder="Enter numbers (e.g. 1,2,3)" />
+
+    <div class="buttons">
+      <button onclick="calculate('mean')">Mean</button>
+      <button onclick="calculate('variance')">Variance</button>
+      <button onclick="calculate('std')">Std Dev</button>
+      <button onclick="calculate('min')">Min</button>
+      <button onclick="calculate('max')">Max</button>
+      <button onclick="calculate('sum')">Sum</button>
+      <button onclick="clearInput()">Clear</button>
+    </div>
+
+    <div class="result" id="result">Result will appear here</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
